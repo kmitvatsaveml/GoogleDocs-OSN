@@ -1,0 +1,41 @@
+# Executables
+*.exe
+*.out
+nameserver
+storageserver
+client
+
+# Object files
+*.o
+*.obj
+
+# Logs
+*.log
+nameserver.log
+storageserver.log
+
+# Runtime data
+nameserver_state.txt
+data/*.txt
+data/*.backup
+!data/.gitkeep
+
+# IDE
+.vscode/
+.vs/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.d
+
+# Test files (cleanup artifacts)
+*TEST*.txt
+*TEST*.md
+*DEBUG*.txt
+*FIX*.md
+*GUIDE*.txt
